@@ -673,7 +673,7 @@ function App() {
             <div className="card-header fw-semibold">解码区域</div>
             <div className="card-body p-0">
               <section className="json-block" aria-label="Header">
-                <div className="field-row">
+                <div className="field-row header-field-row">
                   <label className="form-label mb-0" htmlFor="header-json">
                     头部
                   </label>

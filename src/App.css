@@ -337,9 +337,19 @@
     flex-direction: column;
   }
 
+  .header-field-row {
+    align-items: center;
+    flex-direction: row;
+  }
+
   .field-row .btn-group,
   .field-row .btn {
     width: 100%;
+  }
+
+  .header-field-row .btn-group,
+  .header-field-row .btn {
+    width: auto;
   }
 
   .payload-actions {
